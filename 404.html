@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Stackly</title>
+    <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .error-container {
+            max-width: 800px;
+            margin: 80px auto;
+            padding: 0 20px;
+            text-align: center;
+            flex: 1;
+        }
+        
+        .error-code {
+            font-size: 120px;
+            font-weight: 800;
+            color: #2a5caa;
+            line-height: 1;
+            margin-bottom: 20px;
+        }
+        
+        .error-title {
+            font-size: 2.5rem;
+            color: #1e3a8a;
+            margin-bottom: 20px;
+        }
+        
+        .error-message {
+            font-size: 1.2rem;
+            color: #4b5563;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .button-group {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 60px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary {
+            background: #2a5caa;
+            color: white;
+            border: 2px solid #2a5caa;
+        }
+        
+        .btn-primary:hover {
+            background: #1e3a8a;
+            border-color: #1e3a8a;
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: #2a5caa;
+            border: 2px solid #2a5caa;
+        }
+        
+        .btn-secondary:hover {
+            background: #2a5caa;
+            color: white;
+        }
+        
+        .popular-pages {
+            margin-bottom: 60px;
+        }
+        
+        .popular-pages h3 {
+            font-size: 1.5rem;
+            color: #1e3a8a;
+            margin-bottom: 20px;
+        }
+        
+        .page-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .page-links a {
+            color: #2a5caa;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .page-links a:hover {
+            color: #1e3a8a;
+            text-decoration: underline;
+        }
+        
+        footer {
+            background: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-top: 1px solid #e5e7eb;
+            margin-top: auto;
+        }
+        
+        .copyright {
+            color: #6b7280;
+            margin-bottom: 10px;
+        }
+        
+        .support-link {
+            color: #2a5caa;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .support-link:hover {
+            text-decoration: underline;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .error-code {
+                font-size: 80px;
+            }
+            
+            .error-title {
+                font-size: 2rem;
+            }
+            
+            .button-group {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+            
+            .page-links {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <div class="error-code">404</div>
+        <h1 class="error-title">Page Not Found</h1>
+        <p class="error-message">
+            The page you're looking for doesn't exist or has been moved.
+        </p>
+        
+        <div class="button-group">
+            <a href="index.html" class="btn btn-primary">Go to Homepage</a>
+            <a href="contact.html" class="btn btn-secondary">Contact Support</a>
+        </div>
+        
+        <div class="popular-pages">
+            <h3>Popular Pages</h3>
+            <div class="page-links">
+                <a href="services/digital-marketing.html">Services</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                <a href="blog.html">Blog</a>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p class="copyright">© 2024 Stackly. All rights reserved.</p>
+        <p>
+            <a href="contact.html" class="support-link">Need help? Contact Support</a>
+        </p>
+    </footer>
+</body>
+</html>
